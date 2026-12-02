@@ -687,30 +687,150 @@ p {
 
 .contact {
     background-color: var(--cream);
+    padding: 80px 0;
+    text-align: center;
 }
 
 .contact-content {
-    max-width: 650px;
+    max-width: 750px;
+    margin: 0 auto;
 }
 
-.contact-links {
 
-    margin-top: 10px;
+/* KIS FELIRAT */
 
-    font-family: "Cormorant Garamond", Georgia, serif;
+.contact-label {
+    color: var(--sage);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
 
-    font-size: 26px;
 
-    color: var(--copper);
+/* BEMUTATKOZÓ SZÖVEG */
 
+.contact-description {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--graphite);
+}
+
+
+/* KÖZÖSSÉGI MÉDIA – ELRENDEZÉS */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+
+/* KATTINTHATÓ HIVATKOZÁS */
+
+.social-link {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 10px;
+
+    color: var(--green);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
 }
 
 
-.contact-email:hover {
-    color: var(--green);
+/* KÖR ALAKÚ IKONOK */
+
+.social-icon {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--green);
+    color: var(--cream);
+
+    border-radius: 50%;
+    font-size: 23px;
+
+    transition:
+        background-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+/* ANIMÁCIÓ AZ EGÉR RÁHÚZÁSAKOR */
+
+.social-link:hover .social-icon,
+.social-link:focus-visible .social-icon {
+    background-color: var(--copper);
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(41, 68, 58, 0.15);
+}
+
+.social-link:hover {
+    color: var(--copper);
+}
+
+.social-link:focus-visible {
+    outline: 2px solid var(--copper);
+    outline-offset: 6px;
+}
+
+
+/* MOBILNÉZET */
+
+@media (max-width: 600px) {
+
+    .contact {
+        padding: 50px 0;
+    }
+
+    .contact-description {
+        font-size: 16px;
+    }
+
+    .social-links {
+        gap: 18px;
+    }
+
+    .social-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+    }
+
+    .social-link {
+        font-size: 11px;
+    }
+
+}
+
+
+/* CSÖKKENTETT MOZGÁS */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .social-icon {
+        transition: none;
+    }
+
+    .social-link:hover .social-icon,
+    .social-link:focus-visible .social-icon {
+        transform: none;
+    }
+
 }
 
 
