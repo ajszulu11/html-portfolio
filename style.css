@@ -977,10 +977,6 @@ footer a:hover {
         font-size: 21px;
     }
 
-    .contact-email {
-        font-size: 22px;
-        word-break: break-word;
-    }
 
     .footer-inner {
         flex-direction: column;
