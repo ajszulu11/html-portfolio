@@ -380,8 +380,43 @@ p {
 
 .novel {
     background-color: var(--green);
-
     color: var(--cream);
+    padding: 80px 0;
+}
+
+
+/* KÉTOSZLOPOS KÖNYVBEMUTATÓ */
+
+.novel-presentation {
+    display: grid;
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    gap: 45px;
+    align-items: center;
+}
+
+
+/* KÖNYVBORÍTÓ */
+
+.novel-cover {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+.novel-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+    box-shadow: 8px 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+
+/* REGÉNY SZÖVEGES BEMUTATÁSA */
+
+.novel-content {
+    min-width: 0;
+    max-width: 100%;
 }
 
 .novel h2,
@@ -389,30 +424,23 @@ p {
     color: var(--cream);
 }
 
-.novel-content {
-    max-width: 100%;
-}
-
 .novel-label {
     display: inline-block;
-
     margin-bottom: 20px;
 
     font-size: 13px;
     font-weight: 600;
-
+    letter-spacing: 0.12em;
     text-transform: uppercase;
-    letter-spacing: 0.16em;
 
-    color: var(--copper);
+    color: #D9BC80;
 }
 
 .novel-title {
     font-family: "Cormorant Garamond", Georgia, serif;
-
-    font-size: clamp(44px, 7vw, 72px);
-
-    line-height: 0.95;
+    font-size: clamp(36px, 4vw, 56px);
+    font-weight: 600;
+    line-height: 1.1;
 
     margin-bottom: 25px;
 
@@ -420,20 +448,135 @@ p {
 }
 
 .novel-description {
-    max-width: 850px;
-
     font-family: "Cormorant Garamond", Georgia, serif;
-
-    font-size: 24px;
+    font-size: 25px;
+    font-style: italic;
     line-height: 1.5;
 
     color: var(--light-sage);
-
     margin-bottom: 30px;
 }
 
-.novel p {
+
+/* ELŐRENDELÉSI SZAKASZ */
+
+.novel-preorder {
+    border-top: 1px solid rgba(220, 227, 220, 0.3);
+    padding-top: 30px;
+}
+
+.novel .novel-status {
+    font-family: "Lato", Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    color: #D9BC80;
+    margin-bottom: 20px;
+}
+
+.novel-preorder p {
     color: var(--cream);
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* ELŐRENDELÉSI ÉS INFORMÁCIÓS GOMBOK */
+
+.novel-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.novel .preorder-button {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 18px 25px;
+
+    background-color: #D9BC80;
+    border: 1px solid #D9BC80;
+    color: var(--green);
+
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.novel .preorder-button:hover {
+    background-color: #EAD3A0;
+    border-color: #EAD3A0;
+    color: var(--green);
+
+    box-shadow: 0 5px 20px rgba(217, 188, 128, 0.2);
+}
+
+
+/* BŐVEBBEN A REGÉNYRŐL GOMB */
+
+.novel .novel-details-button {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 14px 25px;
+
+    background-color: transparent;
+    border: 1px solid var(--sage);
+    color: var(--cream);
+
+    font-size: 15px;
+    text-align: center;
+}
+
+.novel .novel-details-button:hover {
+    background-color: rgba(245, 241, 232, 0.08);
+    border-color: #D9BC80;
+    color: #D9BC80;
+}
+
+
+/* MOBILNÉZET */
+
+@media (max-width: 768px) {
+
+    .novel {
+        padding: 50px 0;
+    }
+
+    .novel-presentation {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .novel-cover {
+        max-width: 300px;
+    }
+
+    .novel-content {
+        text-align: center;
+    }
+
+    .novel .novel-title {
+        font-size: clamp(32px, 7vw, 42px);
+    }
+
+    .novel .novel-description {
+        font-size: 22px;
+    }
+
+    .novel-preorder {
+        padding-top: 25px;
+    }
+
+    .novel-buttons {
+        max-width: 450px;
+        margin: 25px auto 0;
+    }
+
 }
 
 
