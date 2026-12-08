@@ -1741,16 +1741,12 @@ footer a:hover {
 
 header {
     background-image:
-        linear-gradient(
-            to right,
-            #F5F1E8 0%,
-            #F5F1E8 40%,
-            rgba(245, 241, 232, 0.85) 50%,
-            rgba(245, 241, 232, 0) 75%
+        linear-gradient(to right,
+            #F5F1E8 30%,
+            transparent 65%
         ),
         url("./images/karacsony.png");
-
-    background-size: 100% 100%, 60% auto;
+    background-size: 100% 100%, 100% auto;
     background-position: right center;
     background-repeat: no-repeat;
 }
