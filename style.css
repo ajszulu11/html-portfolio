@@ -1742,11 +1742,11 @@ footer a:hover {
 header {
     background-image:
         linear-gradient(to right,
-            #F5F1E8 30%,
-            transparent 65%
+            #F5F1E8 25%,
+            transparent 60%
         ),
         url("./images/karacsony.png");
-    background-size: 100% 100%, 100% auto;
+    background-size: 100% 100%, 65% auto;
     background-position: right center;
     background-repeat: no-repeat;
 }
