@@ -1735,4 +1735,40 @@ footer a:hover {
     }
 
 }
+/* =========================================================
+   KARÁCSONYI FEJLÉC – SZEZONÁLIS MEGJELENÉS
+   ========================================================= */
 
+header {
+    background-image:
+        linear-gradient(
+            to right,
+            #F5F1E8 0%,
+            #F5F1E8 40%,
+            rgba(245, 241, 232, 0.85) 50%,
+            rgba(245, 241, 232, 0) 75%
+        ),
+        url("./images/karacsony.png");
+
+    background-size: 100% 100%, 60% auto;
+    background-position: right center;
+    background-repeat: no-repeat;
+}
+
+
+/* A MENÜ HÁTTERE VÁLTOZATLAN MARAD */
+
+header nav {
+    background-color: #F5F1E8;
+}
+
+
+/* MOBILNÉZET */
+
+@media (max-width: 768px) {
+
+    header {
+        background-image: none;
+    }
+
+}
