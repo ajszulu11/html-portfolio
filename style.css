@@ -1736,7 +1736,7 @@ footer a:hover {
 
 }
 /* =========================================================
-   KARÁCSONYI FEJLÉC – SZEZONÁLIS MEGJELENÉS
+   évszakos FEJLÉC – SZEZONÁLIS MEGJELENÉS
    ========================================================= */
       
 
@@ -1749,7 +1749,7 @@ header {
             rgba(245, 241, 232, 0.85) 50%,
             rgba(245, 241, 232, 0) 75%
         ),
-        url("./images/karacsony.png");
+        url("./images/januar.png");
 
     background-size: 100% 100%, 60% auto;
     background-position: right center;
